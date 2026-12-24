@@ -4,7 +4,7 @@ This is an auto-generated list of VPNs retrieved from a specific source.
 
 ## Last Updated
 
-This list was last updated on: Thu, 24 Dec 2026 14:20:40 GMT.
+This list was last updated on: Thu, 24 Dec 2026 20:02:49 GMT.
 
 ## Available Servers
 
@@ -12,105 +12,104 @@ Below is the list of available VPN servers:
 
 | Hostname | IP Address | Ping | Speed | Country | OpenVPN Config |
 |----------|------------|-------|-------|---------|----------------|
-| public-vpn-114 | 219.100.37.60 | 16 | 24.77 Mbps | Japan | [Download 📥](./configs/server_0_JP.ovpn) |
-| public-vpn-50 | 219.100.37.14 | 8 | 19.88 Mbps | Japan | [Download 📥](./configs/server_1_JP.ovpn) |
-| public-vpn-151 | 219.100.37.120 | 18 | 35.52 Mbps | Japan | [Download 📥](./configs/server_2_JP.ovpn) |
-| public-vpn-0 | 219.100.37.18 | 15 | 75.46 Mbps | Japan | [Download 📥](./configs/server_3_JP.ovpn) |
-| public-vpn-213 | 219.100.37.200 | 25 | 40.18 Mbps | Japan | [Download 📥](./configs/server_4_JP.ovpn) |
-| public-vpn-105 | 219.100.37.85 | 8 | 70.68 Mbps | Japan | [Download 📥](./configs/server_5_JP.ovpn) |
-| public-vpn-75 | 219.100.37.24 | 16 | 26.95 Mbps | Japan | [Download 📥](./configs/server_6_JP.ovpn) |
-| public-vpn-67 | 219.100.37.84 | 12 | 45.50 Mbps | Japan | [Download 📥](./configs/server_7_JP.ovpn) |
-| public-vpn-78 | 219.100.37.53 | 13 | 40.90 Mbps | Japan | [Download 📥](./configs/server_8_JP.ovpn) |
-| vpn104717671 | 36.13.6.150 | 7 | 8.17 Mbps | Japan | [Download 📥](./configs/server_9_JP.ovpn) |
-| vpn408435278 | 183.106.84.223 | 27 | 9.57 Mbps | Korea Republic of | [Download 📥](./configs/server_10_KR.ovpn) |
-| vpn818512537 | 121.131.206.225 | 33 | 8.44 Mbps | Korea Republic of | [Download 📥](./configs/server_11_KR.ovpn) |
-| vpn309937355 | 118.34.249.198 | 33 | 8.17 Mbps | Korea Republic of | [Download 📥](./configs/server_12_KR.ovpn) |
-| vpn308777803 | 210.147.155.135 | 5 | 2.14 Mbps | Japan | [Download 📥](./configs/server_13_JP.ovpn) |
-| vpn712024869 | 91.236.85.5 | 14 | 38.53 Mbps | Poland | [Download 📥](./configs/server_14_PL.ovpn) |
-| vpn466281884 | 112.166.16.155 | 30 | 37.36 Mbps | Korea Republic of | [Download 📥](./configs/server_15_KR.ovpn) |
-| vpn790256904 | 211.117.54.119 | 34 | 17.26 Mbps | Korea Republic of | [Download 📥](./configs/server_16_KR.ovpn) |
-| public-vpn-233 | 219.100.37.173 | 29 | 27.01 Mbps | Japan | [Download 📥](./configs/server_17_JP.ovpn) |
-| vpn313325973 | 119.195.5.247 | 26 | 71.53 Mbps | Korea Republic of | [Download 📥](./configs/server_18_KR.ovpn) |
-| vpn400627339 | 211.195.255.166 | 34 | 2.53 Mbps | Korea Republic of | [Download 📥](./configs/server_19_KR.ovpn) |
-| vpn386189651 | 221.163.37.163 | 31 | 10.00 Mbps | Korea Republic of | [Download 📥](./configs/server_20_KR.ovpn) |
-| vpn427063416 | 222.232.103.200 | 35 | 1.97 Mbps | Korea Republic of | [Download 📥](./configs/server_21_KR.ovpn) |
-| public-vpn-204 | 219.100.37.181 | 29 | 40.32 Mbps | Japan | [Download 📥](./configs/server_22_JP.ovpn) |
-| vpn454053944 | 119.64.168.108 | 36 | 9.65 Mbps | Korea Republic of | [Download 📥](./configs/server_23_KR.ovpn) |
-| vpn360713830 | 14.51.196.59 | 28 | 31.41 Mbps | Korea Republic of | [Download 📥](./configs/server_24_KR.ovpn) |
-| laud | 115.179.206.241 | 16 | 33.07 Mbps | Japan | [Download 📥](./configs/server_25_JP.ovpn) |
-| vpn365495065 | 179.253.99.174 | 1 | 5.84 Mbps | United Kingdom | [Download 📥](./configs/server_26_GB.ovpn) |
-| vpn851081503 | 221.71.231.160 | 5 | 9.68 Mbps | Japan | [Download 📥](./configs/server_27_JP.ovpn) |
-| 2i6 | 103.152.178.63 | 20 | 3.03 Mbps | Japan | [Download 📥](./configs/server_28_JP.ovpn) |
-| vpn259503502 | 58.159.15.159 | 1 | 8.53 Mbps | Japan | [Download 📥](./configs/server_29_JP.ovpn) |
-| vpn156444307 | 27.130.17.84 | 9 | 29.59 Mbps | Thailand | [Download 📥](./configs/server_30_TH.ovpn) |
-| vpn538168028 | 58.188.113.188 | 18 | 0.22 Mbps | Japan | [Download 📥](./configs/server_31_JP.ovpn) |
-| vpn629557345 | 58.95.141.223 | 4 | 7.21 Mbps | Japan | [Download 📥](./configs/server_32_JP.ovpn) |
-| vpn933450169 | 106.153.7.87 | 9 | 42.82 Mbps | Japan | [Download 📥](./configs/server_33_JP.ovpn) |
-| vpn896936336 | 110.11.116.185 | 37 | 9.52 Mbps | Korea Republic of | [Download 📥](./configs/server_34_KR.ovpn) |
-| vpn221285705 | 222.120.132.173 | 31 | 7.86 Mbps | Korea Republic of | [Download 📥](./configs/server_35_KR.ovpn) |
-| vpn718496341 | 110.135.227.26 | 29 | 10.30 Mbps | Japan | [Download 📥](./configs/server_36_JP.ovpn) |
-| vpn856749839 | 211.49.100.28 | 34 | 9.12 Mbps | Korea Republic of | [Download 📥](./configs/server_37_KR.ovpn) |
-| vpn617727127 | 218.155.71.59 | 34 | 33.40 Mbps | Korea Republic of | [Download 📥](./configs/server_38_KR.ovpn) |
-| vpn160964377 | 118.217.174.134 | 35 | 9.10 Mbps | Korea Republic of | [Download 📥](./configs/server_39_KR.ovpn) |
-| vpn919050053 | 61.6.42.93 | 3 | 83.21 Mbps | Malaysia | [Download 📥](./configs/server_40_MY.ovpn) |
-| vpn434802815 | 122.222.94.18 | - | 6.49 Mbps | Japan | [Download 📥](./configs/server_41_JP.ovpn) |
-| vpn600849538 | 133.202.239.16 | 8 | 39.72 Mbps | Japan | [Download 📥](./configs/server_42_JP.ovpn) |
-| vpn154872091 | 126.216.148.248 | 4 | 41.50 Mbps | Japan | [Download 📥](./configs/server_43_JP.ovpn) |
-| vpn384166385 | 39.110.20.185 | 5 | 19.73 Mbps | Japan | [Download 📥](./configs/server_44_JP.ovpn) |
-| vpn953960224 | 106.173.94.75 | 9 | 49.43 Mbps | Japan | [Download 📥](./configs/server_45_JP.ovpn) |
-| vpn845193678 | 153.227.87.9 | 12 | 22.19 Mbps | Japan | [Download 📥](./configs/server_46_JP.ovpn) |
-| vpn842243824 | 188.112.183.3 | 12 | 10.57 Mbps | Latvia | [Download 📥](./configs/server_47_LV.ovpn) |
-| vpn977995920 | 124.123.177.148 | 14 | 4.65 Mbps | India | [Download 📥](./configs/server_48_IN.ovpn) |
-| vpn193195706 | 153.222.100.82 | 23 | 10.19 Mbps | Japan | [Download 📥](./configs/server_49_JP.ovpn) |
-| vpn729764028 | 182.8.211.90 | 22 | 7.30 Mbps | Indonesia | [Download 📥](./configs/server_50_ID.ovpn) |
-| vpn429507012 | 211.105.25.122 | 28 | 7.48 Mbps | Korea Republic of | [Download 📥](./configs/server_51_KR.ovpn) |
-| vpn961111203 | 77.90.61.218 | 1 | 11.21 Mbps | Germany | [Download 📥](./configs/server_52_DE.ovpn) |
-| vpn206750735 | 14.46.190.186 | 28 | 13.38 Mbps | Korea Republic of | [Download 📥](./configs/server_53_KR.ovpn) |
-| vpn105886003 | 39.124.91.50 | 38 | 9.17 Mbps | Korea Republic of | [Download 📥](./configs/server_54_KR.ovpn) |
-| vpn380970810 | 59.11.176.107 | 30 | 53.99 Mbps | Korea Republic of | [Download 📥](./configs/server_55_KR.ovpn) |
-| vpn315820327 | 175.125.200.190 | 29 | 9.58 Mbps | Korea Republic of | [Download 📥](./configs/server_56_KR.ovpn) |
-| vpn351614236 | 112.146.217.193 | 39 | 25.30 Mbps | Korea Republic of | [Download 📥](./configs/server_57_KR.ovpn) |
-| vpn363831111 | 175.193.49.204 | 32 | 25.32 Mbps | Korea Republic of | [Download 📥](./configs/server_58_KR.ovpn) |
-| vpn472930231 | 147.47.24.12 | 37 | 27.26 Mbps | Korea Republic of | [Download 📥](./configs/server_59_KR.ovpn) |
-| vpn571069303 | 221.151.168.43 | 30 | 44.30 Mbps | Korea Republic of | [Download 📥](./configs/server_60_KR.ovpn) |
-| vpn310178043 | 184.82.45.66 | 12 | 23.24 Mbps | Thailand | [Download 📥](./configs/server_61_TH.ovpn) |
-| vpn278436834 | 46.241.114.208 | 53 | 5.55 Mbps | Russian Federation | [Download 📥](./configs/server_62_RU.ovpn) |
-| vpn398413002 | 24.35.93.219 | 17 | 3.98 Mbps | United States | [Download 📥](./configs/server_63_US.ovpn) |
-| vpn752377649 | 38.78.164.15 | 8 | 5.91 Mbps | United States | [Download 📥](./configs/server_64_US.ovpn) |
-| vpn549771002 | 126.130.157.147 | 9 | 50.82 Mbps | Japan | [Download 📥](./configs/server_65_JP.ovpn) |
-| vpn664218160 | 138.130.36.91 | 16 | 29.04 Mbps | Australia | [Download 📥](./configs/server_66_AU.ovpn) |
-| vpn110060260 | 59.135.173.211 | 20 | 20.12 Mbps | Japan | [Download 📥](./configs/server_67_JP.ovpn) |
-| vpn308625507 | 153.169.167.16 | 4 | 17.05 Mbps | Japan | [Download 📥](./configs/server_68_JP.ovpn) |
-| vpn415531016 | 27.130.2.118 | 6 | 73.61 Mbps | Thailand | [Download 📥](./configs/server_69_TH.ovpn) |
-| vpn480474476 | 126.79.205.95 | 4 | 30.02 Mbps | Japan | [Download 📥](./configs/server_70_JP.ovpn) |
-| vpn294594883 | 210.255.254.56 | 4 | 9.54 Mbps | Japan | [Download 📥](./configs/server_71_JP.ovpn) |
-| vpn198732322 | 153.170.49.78 | 24 | 5.09 Mbps | Japan | [Download 📥](./configs/server_72_JP.ovpn) |
-| vpn473388778 | 60.96.219.14 | 14 | 6.44 Mbps | Japan | [Download 📥](./configs/server_73_JP.ovpn) |
-| vpn104993915 | 104.251.157.4 | 10 | 84.69 Mbps | Japan | [Download 📥](./configs/server_74_JP.ovpn) |
-| vpn991364498 | 130.62.148.8 | 12 | 15.25 Mbps | Japan | [Download 📥](./configs/server_75_JP.ovpn) |
-| vpn243979049 | 27.130.46.230 | 4 | 28.64 Mbps | Thailand | [Download 📥](./configs/server_76_TH.ovpn) |
-| vpn110457251 | 106.181.1.142 | 25 | 38.77 Mbps | Japan | [Download 📥](./configs/server_77_JP.ovpn) |
-| vpn122623644 | 101.1.153.226 | 5 | 70.07 Mbps | Japan | [Download 📥](./configs/server_78_JP.ovpn) |
-| vpn486394684 | 79.173.95.69 | 14 | 5.30 Mbps | Russian Federation | [Download 📥](./configs/server_79_RU.ovpn) |
-| vpn634383280 | 150.249.117.150 | 2 | 32.07 Mbps | Japan | [Download 📥](./configs/server_80_JP.ovpn) |
-| vpn240714831 | 31.56.18.178 | 1 | 7.14 Mbps | United Kingdom | [Download 📥](./configs/server_81_GB.ovpn) |
-| vpn189512672 | 59.11.212.8 | 31 | 6.87 Mbps | Korea Republic of | [Download 📥](./configs/server_82_KR.ovpn) |
-| vpn169283649 | 83.149.196.104 | 21 | 5.95 Mbps | Russian Federation | [Download 📥](./configs/server_83_RU.ovpn) |
-| vpn124446893 | 14.37.237.19 | 31 | 9.12 Mbps | Korea Republic of | [Download 📥](./configs/server_84_KR.ovpn) |
-| vpn246230397 | 177.239.89.181 | 30 | 12.85 Mbps | Mexico | [Download 📥](./configs/server_85_MX.ovpn) |
-| vpn686704963 | 124.63.94.175 | 61 | 10.13 Mbps | Korea Republic of | [Download 📥](./configs/server_86_KR.ovpn) |
-| vpn506095667 | 88.200.214.180 | 36 | 3.43 Mbps | Russian Federation | [Download 📥](./configs/server_87_RU.ovpn) |
-| vpn580851334 | 176.50.63.249 | 73 | 7.74 Mbps | Russian Federation | [Download 📥](./configs/server_88_RU.ovpn) |
-| vpn219927787 | 84.22.153.63 | 70 | 9.05 Mbps | Russian Federation | [Download 📥](./configs/server_89_RU.ovpn) |
-| vpn353146232 | 212.164.214.213 | 67 | 24.56 Mbps | Russian Federation | [Download 📥](./configs/server_90_RU.ovpn) |
-| vpn866691779 | 222.99.252.47 | - | 43.19 Mbps | Korea Republic of | [Download 📥](./configs/server_91_KR.ovpn) |
-| vpn962807581 | 180.63.127.109 | - | 19.26 Mbps | Japan | [Download 📥](./configs/server_92_JP.ovpn) |
-| vpn859268561 | 164.138.88.216 | 110 | 7.92 Mbps | Russian Federation | [Download 📥](./configs/server_93_RU.ovpn) |
-| vpn747800029 | 188.187.190.31 | - | 10.31 Mbps | Russian Federation | [Download 📥](./configs/server_94_RU.ovpn) |
-| vpn265277249 | 150.40.105.9 | 1 | 10.51 Mbps | Croatia (LOCAL Name: Hrvatska) | [Download 📥](./configs/server_95_HR.ovpn) |
-| vpn621901453 | 125.130.97.89 | 28 | 5.88 Mbps | Korea Republic of | [Download 📥](./configs/server_96_KR.ovpn) |
-| vpn429922709 | 150.40.105.7 | 9 | 9.54 Mbps | Croatia (LOCAL Name: Hrvatska) | [Download 📥](./configs/server_97_HR.ovpn) |
-| vpn475858293 | 153.135.6.164 | 6 | 24.09 Mbps | Japan | [Download 📥](./configs/server_98_JP.ovpn) |
+| public-vpn-251 | 219.100.37.223 | 20 | 50.14 Mbps | Japan | [Download 📥](./configs/server_0_JP.ovpn) |
+| public-vpn-207 | 219.100.37.167 | 23 | 30.18 Mbps | Japan | [Download 📥](./configs/server_1_JP.ovpn) |
+| public-vpn-163 | 219.100.37.126 | 8 | 13.28 Mbps | Japan | [Download 📥](./configs/server_2_JP.ovpn) |
+| public-vpn-210 | 219.100.37.198 | 15 | 26.55 Mbps | Japan | [Download 📥](./configs/server_3_JP.ovpn) |
+| public-vpn-220 | 219.100.37.221 | 18 | 19.35 Mbps | Japan | [Download 📥](./configs/server_4_JP.ovpn) |
+| public-vpn-218 | 219.100.37.187 | 13 | 18.84 Mbps | Japan | [Download 📥](./configs/server_5_JP.ovpn) |
+| public-vpn-79 | 219.100.37.27 | 14 | 23.10 Mbps | Japan | [Download 📥](./configs/server_6_JP.ovpn) |
+| public-vpn-222 | 219.100.37.183 | 8 | 45.89 Mbps | Japan | [Download 📥](./configs/server_7_JP.ovpn) |
+| public-vpn-105 | 219.100.37.85 | 29 | 54.75 Mbps | Japan | [Download 📥](./configs/server_8_JP.ovpn) |
+| public-vpn-55 | 219.100.37.20 | 14 | 20.76 Mbps | Japan | [Download 📥](./configs/server_9_JP.ovpn) |
+| public-vpn-223 | 219.100.37.199 | 15 | 25.88 Mbps | Japan | [Download 📥](./configs/server_10_JP.ovpn) |
+| public-vpn-104 | 219.100.37.58 | 8 | 20.20 Mbps | Japan | [Download 📥](./configs/server_11_JP.ovpn) |
+| public-vpn-67 | 219.100.37.84 | 21 | 39.16 Mbps | Japan | [Download 📥](./configs/server_12_JP.ovpn) |
+| public-vpn-52 | 219.100.37.16 | 21 | 19.86 Mbps | Japan | [Download 📥](./configs/server_13_JP.ovpn) |
+| public-vpn-129 | 219.100.37.103 | 16 | 22.03 Mbps | Japan | [Download 📥](./configs/server_14_JP.ovpn) |
+| public-vpn-102 | 219.100.37.32 | 11 | 43.84 Mbps | Japan | [Download 📥](./configs/server_15_JP.ovpn) |
+| public-vpn-88 | 219.100.37.30 | 19 | 22.95 Mbps | Japan | [Download 📥](./configs/server_16_JP.ovpn) |
+| vpn188811855 | 126.88.122.179 | 7 | 44.99 Mbps | Japan | [Download 📥](./configs/server_17_JP.ovpn) |
+| vpn630461743 | 223.133.135.144 | 11 | 61.37 Mbps | Japan | [Download 📥](./configs/server_18_JP.ovpn) |
+| vpn144440524 | 121.139.53.139 | 27 | 73.16 Mbps | Korea Republic of | [Download 📥](./configs/server_19_KR.ovpn) |
+| vpn757848378 | 59.129.4.77 | 4 | 59.96 Mbps | Japan | [Download 📥](./configs/server_20_JP.ovpn) |
+| public-vpn-211 | 219.100.37.168 | 8 | 21.72 Mbps | Japan | [Download 📥](./configs/server_21_JP.ovpn) |
+| vpn665972135 | 175.211.179.57 | 31 | 82.47 Mbps | Korea Republic of | [Download 📥](./configs/server_22_KR.ovpn) |
+| vpn427063416 | 222.232.103.200 | 35 | 2.87 Mbps | Korea Republic of | [Download 📥](./configs/server_23_KR.ovpn) |
+| vpn742294598 | 1.240.44.87 | 38 | 26.23 Mbps | Korea Republic of | [Download 📥](./configs/server_24_KR.ovpn) |
+| vpn112085302 | 58.120.95.249 | 31 | 68.28 Mbps | Korea Republic of | [Download 📥](./configs/server_25_KR.ovpn) |
+| vpn718820171 | 210.239.247.25 | 28 | 8.14 Mbps | Japan | [Download 📥](./configs/server_26_JP.ovpn) |
+| laud | 115.179.206.241 | 13 | 39.26 Mbps | Japan | [Download 📥](./configs/server_27_JP.ovpn) |
+| vpn769612867 | 180.71.127.177 | 38 | 8.70 Mbps | Korea Republic of | [Download 📥](./configs/server_28_KR.ovpn) |
+| vpn215791012 | 118.33.153.180 | 34 | 9.89 Mbps | Korea Republic of | [Download 📥](./configs/server_29_KR.ovpn) |
+| vpn744556868 | 218.129.162.37 | 14 | 118.99 Mbps | Japan | [Download 📥](./configs/server_30_JP.ovpn) |
+| vpn559841433 | 59.129.176.190 | 3 | 92.16 Mbps | Japan | [Download 📥](./configs/server_31_JP.ovpn) |
+| vpn831866080 | 61.73.152.142 | 31 | 75.31 Mbps | Korea Republic of | [Download 📥](./configs/server_32_KR.ovpn) |
+| vpn133101722 | 182.231.77.36 | 37 | 7.57 Mbps | Korea Republic of | [Download 📥](./configs/server_33_KR.ovpn) |
+| public-vpn-202 | 219.100.37.197 | 8 | 28.64 Mbps | Japan | [Download 📥](./configs/server_34_JP.ovpn) |
+| public-vpn-253 | 219.100.37.207 | 9 | 30.08 Mbps | Japan | [Download 📥](./configs/server_35_JP.ovpn) |
+| vpn948951892 | 60.134.20.213 | 6 | 39.50 Mbps | Japan | [Download 📥](./configs/server_36_JP.ovpn) |
+| vpn603192043 | 49.166.176.121 | 37 | 1.48 Mbps | Korea Republic of | [Download 📥](./configs/server_37_KR.ovpn) |
+| 2i6 | 103.152.178.63 | 20 | 3.73 Mbps | Japan | [Download 📥](./configs/server_38_JP.ovpn) |
+| vpn481731763 | 126.200.176.161 | 8 | 16.73 Mbps | Japan | [Download 📥](./configs/server_39_JP.ovpn) |
+| vpn557240012 | 59.21.68.164 | 25 | 42.14 Mbps | Korea Republic of | [Download 📥](./configs/server_40_KR.ovpn) |
+| vpn232688011 | 222.226.230.206 | 8 | 80.43 Mbps | Japan | [Download 📥](./configs/server_41_JP.ovpn) |
+| vpn126377407 | 126.219.0.177 | 12 | 25.30 Mbps | Japan | [Download 📥](./configs/server_42_JP.ovpn) |
+| vpn486806488 | 160.248.170.91 | 12 | 31.51 Mbps | Japan | [Download 📥](./configs/server_43_JP.ovpn) |
+| vpn536610324 | 46.180.129.97 | 67 | 18.28 Mbps | Russian Federation | [Download 📥](./configs/server_44_RU.ovpn) |
+| vpn892904401 | 14.51.43.165 | 28 | 37.63 Mbps | Korea Republic of | [Download 📥](./configs/server_45_KR.ovpn) |
+| vpn125817256 | 106.167.105.154 | 6 | 9.00 Mbps | Japan | [Download 📥](./configs/server_46_JP.ovpn) |
+| vpn840444607 | 211.194.30.183 | 29 | 15.74 Mbps | Korea Republic of | [Download 📥](./configs/server_47_KR.ovpn) |
+| vpn462059193 | 58.233.2.51 | 39 | 6.08 Mbps | Korea Republic of | [Download 📥](./configs/server_48_KR.ovpn) |
+| vpn602978780 | 124.45.20.20 | 17 | 25.78 Mbps | Japan | [Download 📥](./configs/server_49_JP.ovpn) |
+| vpn591932658 | 126.78.142.9 | 8 | 8.56 Mbps | Japan | [Download 📥](./configs/server_50_JP.ovpn) |
+| vpn591509589 | 113.154.67.10 | 6 | 7.24 Mbps | Japan | [Download 📥](./configs/server_51_JP.ovpn) |
+| vpn727003635 | 126.208.99.9 | 12 | 21.29 Mbps | Japan | [Download 📥](./configs/server_52_JP.ovpn) |
+| vpn733782555 | 94.159.74.210 | 39 | 0.02 Mbps | Russian Federation | [Download 📥](./configs/server_53_RU.ovpn) |
+| vpn538168028 | 58.188.113.188 | - | 0.22 Mbps | Japan | [Download 📥](./configs/server_54_JP.ovpn) |
+| vpn519699417 | 5.143.105.204 | 126 | 9.02 Mbps | Russian Federation | [Download 📥](./configs/server_55_RU.ovpn) |
+| vpn683041786 | 211.2.107.49 | 9 | 80.99 Mbps | Japan | [Download 📥](./configs/server_56_JP.ovpn) |
+| vpn258563631 | 153.232.63.218 | 6 | 9.47 Mbps | Japan | [Download 📥](./configs/server_57_JP.ovpn) |
+| vpn932601979 | 151.229.196.73 | - | 15.83 Mbps | United Kingdom | [Download 📥](./configs/server_58_GB.ovpn) |
+| vpn500363059 | 59.23.82.189 | 34 | 8.25 Mbps | Korea Republic of | [Download 📥](./configs/server_59_KR.ovpn) |
+| vpn709505933 | 220.70.48.77 | 31 | 44.61 Mbps | Korea Republic of | [Download 📥](./configs/server_60_KR.ovpn) |
+| vpn292059862 | 59.21.104.173 | 27 | 5.27 Mbps | Korea Republic of | [Download 📥](./configs/server_61_KR.ovpn) |
+| vpn660906664 | 110.13.182.59 | 37 | 9.85 Mbps | Korea Republic of | [Download 📥](./configs/server_62_KR.ovpn) |
+| vpn549204742 | 223.132.148.35 | 40 | 7.01 Mbps | Japan | [Download 📥](./configs/server_63_JP.ovpn) |
+| vpn321021680 | 138.64.112.97 | 17 | 2.49 Mbps | Japan | [Download 📥](./configs/server_64_JP.ovpn) |
+| vpn582814215 | 125.176.199.132 | 65 | 7.20 Mbps | Korea Republic of | [Download 📥](./configs/server_65_KR.ovpn) |
+| vpn310993318 | 115.65.187.82 | 12 | 8.12 Mbps | Japan | [Download 📥](./configs/server_66_JP.ovpn) |
+| vpn341413712 | 219.211.210.169 | 4 | 97.08 Mbps | Japan | [Download 📥](./configs/server_67_JP.ovpn) |
+| vpn415531016 | 27.130.2.118 | 5 | 80.56 Mbps | Thailand | [Download 📥](./configs/server_68_TH.ovpn) |
+| vpn410053424 | 210.165.117.37 | 4 | 7.94 Mbps | Japan | [Download 📥](./configs/server_69_JP.ovpn) |
+| vpn209711346 | 39.122.132.75 | 413 | 6.28 Mbps | Korea Republic of | [Download 📥](./configs/server_70_KR.ovpn) |
+| vpn414363395 | 183.89.6.21 | 4 | 23.12 Mbps | Thailand | [Download 📥](./configs/server_71_TH.ovpn) |
+| vpn291007099 | 126.62.77.28 | 5 | 8.89 Mbps | Japan | [Download 📥](./configs/server_72_JP.ovpn) |
+| vpn446563693 | 5.166.140.170 | 14 | 4.26 Mbps | Russian Federation | [Download 📥](./configs/server_73_RU.ovpn) |
+| vpn678658787 | 2.26.167.48 | 1 | 7.28 Mbps | United Arab Emirates | [Download 📥](./configs/server_74_AE.ovpn) |
+| vpn769818775 | 219.104.38.81 | 2 | 29.42 Mbps | Japan | [Download 📥](./configs/server_75_JP.ovpn) |
+| vpn240582959 | 180.199.135.155 | 4 | 97.73 Mbps | Japan | [Download 📥](./configs/server_76_JP.ovpn) |
+| vpn770123057 | 27.130.157.213 | 16 | 40.35 Mbps | Thailand | [Download 📥](./configs/server_77_TH.ovpn) |
+| vpn173090820 | 220.92.157.114 | 25 | 25.56 Mbps | Korea Republic of | [Download 📥](./configs/server_78_KR.ovpn) |
+| vpn103215521 | 113.158.224.195 | 14 | 8.54 Mbps | Japan | [Download 📥](./configs/server_79_JP.ovpn) |
+| vpn116763514 | 14.132.54.4 | 5 | 95.67 Mbps | Japan | [Download 📥](./configs/server_80_JP.ovpn) |
+| vpn400048956 | 133.232.165.18 | 8 | 8.92 Mbps | Japan | [Download 📥](./configs/server_81_JP.ovpn) |
+| vpn837269740 | 211.230.229.81 | 30 | 44.10 Mbps | Korea Republic of | [Download 📥](./configs/server_82_KR.ovpn) |
+| vpn550553597 | 220.123.111.248 | 30 | 42.87 Mbps | Korea Republic of | [Download 📥](./configs/server_83_KR.ovpn) |
+| vpn470489867 | 149.54.201.110 | 7 | 25.34 Mbps | Japan | [Download 📥](./configs/server_84_JP.ovpn) |
+| vpn831908365 | 184.82.159.34 | 10 | 2.78 Mbps | Thailand | [Download 📥](./configs/server_85_TH.ovpn) |
+| vpn821731215 | 119.197.200.143 | 32 | 45.76 Mbps | Korea Republic of | [Download 📥](./configs/server_86_KR.ovpn) |
+| vpn195565372 | 115.23.214.41 | 27 | 13.51 Mbps | Korea Republic of | [Download 📥](./configs/server_87_KR.ovpn) |
+| vpn954359166 | 112.160.139.229 | 28 | 8.28 Mbps | Korea Republic of | [Download 📥](./configs/server_88_KR.ovpn) |
+| vpn331848338 | 220.80.9.2 | 30 | 6.52 Mbps | Korea Republic of | [Download 📥](./configs/server_89_KR.ovpn) |
+| vpn755967672 | 203.133.220.104 | 38 | 12.82 Mbps | Japan | [Download 📥](./configs/server_90_JP.ovpn) |
+| vpn952776416 | 14.36.227.92 | 33 | 21.02 Mbps | Korea Republic of | [Download 📥](./configs/server_91_KR.ovpn) |
+| vpn459915723 | 211.248.52.9 | 31 | 7.29 Mbps | Korea Republic of | [Download 📥](./configs/server_92_KR.ovpn) |
+| vpn905664785 | 58.124.211.217 | 34 | 7.87 Mbps | Korea Republic of | [Download 📥](./configs/server_93_KR.ovpn) |
+| vpn561268334 | 211.63.204.240 | 31 | 41.79 Mbps | Korea Republic of | [Download 📥](./configs/server_94_KR.ovpn) |
+| vpn254219744 | 125.131.29.196 | 32 | 73.59 Mbps | Korea Republic of | [Download 📥](./configs/server_95_KR.ovpn) |
+| vpn479397859 | 87.250.205.159 | 44 | 6.79 Mbps | Russian Federation | [Download 📥](./configs/server_96_RU.ovpn) |
+| vpn804959518 | 116.43.160.131 | 36 | 8.38 Mbps | Korea Republic of | [Download 📥](./configs/server_97_KR.ovpn) |
 
 
 ### Note: Please respect the terms of use for each VPN.
